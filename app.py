@@ -75,5 +75,6 @@ def api_delete_memo(id):
     delete_memo(id)
     return jsonify({"message": f"メモ (ID:{id}) を削除しました"})
 
+# app.pyを実行する
 if __name__ == "__main__":
     app.run(debug=True)
